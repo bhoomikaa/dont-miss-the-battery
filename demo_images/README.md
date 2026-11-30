@@ -1,0 +1,1 @@
+Six unmodified test images from RecyBat24 (Acaro Chacon et al., 2025, Scientific Data 12:843; Zenodo record 15490523), licensed CC BY-NC-ND 4.0, used here for non-commercial teaching only. File names are prefixed with the battery type.
