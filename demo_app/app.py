@@ -256,7 +256,9 @@ CSS = """
 .stat b {font-size:1.6em; color:#2a78d6; display:block} .stat span {color:#55544e; font-size:0.9em}
 .badge {background:#fafaf8; border-radius:10px; padding:10px 12px; margin-top:4px} .badge .meta {color:#8a897f; font-size:0.85em}
 .muted {color:#8a897f}
-.banner {border:3px solid; border-radius:14px; padding:12px 18px; background:#fcfcfb}
+.banner {border:3px solid; border-radius:14px; padding:12px 18px; background:#fcfcfb; color:#2b2b29 !important}
+.banner .bb, .banner .bb b {color:#2b2b29 !important} .badge, .badge b {color:#2b2b29 !important}
+.stat span {color:#55544e !important}
 .banner .bh {font-size:1.55em; font-weight:800; letter-spacing:0.3px} .banner .bb {font-size:1.05em; margin-top:2px}
 .banner .bs {color:#8a897f; font-size:0.85em; margin-top:6px}
 .scen {flex-wrap: wrap !important; gap: 6px !important}
